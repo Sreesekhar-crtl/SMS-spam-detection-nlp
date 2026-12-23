@@ -1,2 +1,3 @@
 # SMS-spam-detection-nlp
 SMS spam detection system built with Python, NLP and machine learning. Compares Random Forest, SVM, Logistic Regression and KNN using TF-IDF and SMOTE, with LIME explanations and a Streamlit app for live testing. Best model: Random Forest, 98.26% accuracy, 99.13% precision, 87.02% recall. MSc Data Analytics thesis project.
+I built an SMS spam detector for my MSc thesis because scam texts cost people real money and simple keyword filters are easy to trick; it reached 98% accuracy and shows why each message was flagged. What I'd change now is the 13% of spam it still misses: I'd train it on newer, multilingual messages and test a transformer model like BERT, which understands context better than word counts.
